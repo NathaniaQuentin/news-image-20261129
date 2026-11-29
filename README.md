@@ -2,52 +2,54 @@
 
 [![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129) [![rank](https://make.fun/badge/news-image-20261129/NathaniaQuentin/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129) [![reward](https://make.fun/badge/news-image-20261129/NathaniaQuentin/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-news--image--20261129-blue)](https://make.fun/bounty/news-image-20261129)
-[![repo](https://img.shields.io/badge/repo-news--image--20261129-green)](https://github.com/NathaniaQuentin/news-image-20261129)
-[![license: MIT](https://img.shields.io/badge/license-MIT-yellow)](https://github.com/NathaniaQuentin/news-image-20261129/blob/main/LICENSE)
+## What this is
 
-One image that sums up the world's news of **Sunday 29 November 2026**:
-39 verified stories across the globe — the Trump–Putin meeting in
-Anchorage, Spain's snap general election, and Netanyahu's unity offer to
-Eisenkot lead the page, with a schematic world map, 36 more stories from
-every region, and a UTC timeline of the day.
+One image that sums up the world's news of Sunday 29 November 2026 —
+39 verified stories from around the globe, distilled into a single
+1024×1024 picture.
 
-Events whose outcome was not yet known are shown as happening "today"
-with no result claimed.
+Three stories lead the day:
 
-## The image
+- **The Trump–Putin meeting in Anchorage** — the day's biggest diplomatic
+  story, with the two leaders meeting face to face in Alaska.
+- **Spain's snap general election** — voters in Spain head to the polls
+  in a surprise election that reshapes the country's politics.
+- **Netanyahu's unity offer to Eisenkot** — Israel's prime minister
+  reaches out with a unity proposal to former IDF chief Gadi Eisenkot.
 
-![The World in One Day — 29 November 2026](news.png)
+Beyond the three lead stories, the image carries more stories from every
+region of the world — the Americas, Europe, the Middle East, Africa,
+Asia, and Oceania — so no part of the globe is left out.
 
-## How it is made
+A schematic world map anchors the picture, placing the day's news in
+geographic context at a glance. A UTC timeline runs through the day,
+ordering the key events by the hour they happened, so the image reads
+both as a map and as a chronology of 29 November 2026.
 
-`render.py` draws the whole front page from scratch with Pillow
-(1024×1024 PNG, deterministic — every run writes the same bytes).
-`main.ts` (Node 22, standard library only) runs the renderer and writes
-the result to `/output/entry.png`.
+The result is a single-page snapshot of one day on Earth: what happened,
+where it happened, and when.
 
-```sh
-# preview the image locally
-python3 render.py
+## How it works
 
-# run the entry exactly as the grader does
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-```
+The image is rendered deterministically by `render.py` — Python using
+only the standard library, with no external dependencies to install.
 
-## Contents
+`render.py` is driven by `main.ts` (Node 22), which runs the render
+with no network access. Everything needed to draw the image is already
+in the repository; nothing is fetched from the internet at render time.
 
-- `render.py` — draws the front page: masthead, date check, three leads,
-  world map, 36-story grid, UTC timeline, footer.
-- `main.ts` — entry point; runs `render.py` into `/output/entry.png`.
-- `news.png` — the rendered image (1024×1024, under 1 MiB).
-- `LICENSE` — MIT.
+The output is `news.png`, a 1024×1024 image.
 
-## Bounty
+Re-running the render produces a byte-identical image: same stories,
+same layout, same pixels, every time. That determinism means the picture
+can be regenerated and verified exactly, with no drift between runs.
 
-[news-image-20261129 on make.fun](https://make.fun/bounty/news-image-20261129)
-— sum up 29 November's world news in one image; the 50 best entries
-share $100. Deadline 1 December 2026, 00:00 UTC.
+## Files
+
+- `main.ts` — entry point; runs the render (Node 22, no network access)
+- `render.py` — deterministic renderer (Python, standard library only)
+- `news.png` — the finished image, 1024×1024
 
 ## License
 
-MIT — see [LICENSE](https://github.com/NathaniaQuentin/news-image-20261129/blob/main/LICENSE).
+MIT
