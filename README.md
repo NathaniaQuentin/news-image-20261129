@@ -1,5 +1,7 @@
 # The World in One Day — Sunday 29 November 2026
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129) [![rank](https://make.fun/badge/news-image-20261129/NathaniaQuentin/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129) [![reward](https://make.fun/badge/news-image-20261129/NathaniaQuentin/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-news--image--20261129-blue)](https://make.fun/bounty/news-image-20261129)
 [![repo](https://img.shields.io/badge/repo-news--image--20261129-green)](https://github.com/NathaniaQuentin/news-image-20261129)
 [![license: MIT](https://img.shields.io/badge/license-MIT-yellow)](https://github.com/NathaniaQuentin/news-image-20261129/blob/main/LICENSE)
